@@ -24,6 +24,8 @@ Examples of usage ZgeOuya IAP in ZGE can be found at the [download page](http://
   1. Ask for status of the controller buttons with `joyGetButton()` function and status of the joystick axis with the `joyGetAxis()` functions. These functions are usually called from`OnUpdate` section of `ZApplication`, `AppState`, or `Model` components.
   1. To identify OUYA buttons and axes, use the `OUYA_*` codes defined in the library.
 
+Video about how to add OUYA Controller to an existing ZGE project:
+
 <a href='http://www.youtube.com/watch?feature=player_embedded&v=99y2JBYSbD0' target='_blank'><img src='http://img.youtube.com/vi/99y2JBYSbD0/0.jpg' width='425' height=344 /></a>
 
 # Building application for OUYA IAP #
